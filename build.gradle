@@ -52,8 +52,10 @@ dependencies {
     implementation 'io.quarkiverse.quinoa:quarkus-quinoa:4.0.1'
 
     implementation 'io.quarkus:quarkus-arc'
+    // JSON console logging, switched on per profile in application.properties
+    implementation 'io.quarkus:quarkus-logging-json'
     testImplementation 'io.quarkus:quarkus-junit'
-    testImplementation 'io.quarkus:quarkus-junit5-mockito'
+    testImplementation 'io.quarkus:quarkus-junit-mockito'
     testImplementation 'io.rest-assured:rest-assured'
 }
 

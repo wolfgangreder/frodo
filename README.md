@@ -1,6 +1,6 @@
 # Frodo
 
-Frodo is a Quarkus 3.34.x server application for Modbus TCP communication with PV (photovoltaic) inverters and related devices. It supports device management, SunSpec model discovery, scheduled data collection, grid export control, energy cost tracking, and monitoring — all accessible via REST APIs, MQTT messaging, and a React frontend.
+Frodo is a Quarkus 4.0.x server application for Modbus TCP communication with PV (photovoltaic) inverters and related devices. It supports device management, SunSpec model discovery, scheduled data collection, grid export control, energy cost tracking, and monitoring — all accessible via REST APIs, MQTT messaging, and a React frontend.
 
 ## Features
 

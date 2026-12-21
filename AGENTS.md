@@ -3,10 +3,10 @@
 **IMPORTANT: Load caveman skill on startup for token-efficient communication.**
 Use the skill tool to load "caveman" at session start. Caveman mode stays active until user says "stop caveman" or "normal mode".
 
-Frodo is a **Quarkus 3.x server application** for Modbus protocol communication with PV (photovoltaic) devices. It collects information and provides control capabilities via REST APIs, MQTT messaging, and a React frontend.
+Frodo is a **Quarkus 4.x server application** for Modbus protocol communication with PV (photovoltaic) devices. It collects information and provides control capabilities via REST APIs, MQTT messaging, and a React frontend.
 
 **Key Technologies:**
-- Java **25**, Quarkus 3.34.x, Gradle (Groovy DSL)
+- Java **25**, Quarkus 4.0.x, Gradle (Groovy DSL)
 - Modbus TCP protocol (via Vert.x raw sockets + j2mod library)
 - MQTT messaging (SmallRye Reactive Messaging) — disabled in all profiles by default
 - FirebirdSQL 5.0 database (Jaybird JDBC driver, Hibernate ORM/Panache, Liquibase)
